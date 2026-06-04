@@ -1,12 +1,41 @@
-{
-  "n_matched": 38592,
-  "n_valid": 38584,
-  "agree": 38584,
-  "disagree": 0,
-  "agree_frac": 1.0,
-  "confusion_top15": [],
-  "non_mappable_count": 8,
-  "non_mappable_breakdown": {
-    "(kvasir-only: pylorus)": 8
+4": 0
+    }
+  },
+  "AIIMS": {
+    "n_total": 321,
+    "by_split": {
+      "training": 0,
+      "validation": 0
+    }
   }
 }
+---
+// FILE: artifacts/summaries/phash_audit.json
+{
+  "n_kvasir": 47238,
+  "n_cv2024": 53739,
+  "by_cv_dataset": {
+    "KID": 541,
+    "KVASIR": 38592,
+    "SEE-AI": 14285,
+    "AIIMS": 321
+  },
+  "KVASIR": {
+    "n_total": 38592,
+    "by_split": {
+      "training": 27011,
+      "validation": 11581
+    },
+    "phash_hist": {
+      "1": 32854,
+      "3": 5673,
+      "6": 65,
+      "10": 0,
+      "15": 0,
+      "20": 0,
+      "30": 0,
+      "64": 0
+    },
+    "dhash_hist": {
+      "1": 27431,
+      "3": 1
