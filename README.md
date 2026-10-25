@@ -1,3 +1,13 @@
+## Français
+
+Code et données associés à une étude d’audit du défi Capsule Vision 2024. Exemple : reproduire les analyses décrites par l’article en suivant les instructions et conditions d’accès du dépôt.
+
+## English
+
+Code and data accompanying an audit study of the Capsule Vision 2024 challenge. Example: reproduce the analyses described in the paper, following the repository instructions and data-access terms.
+
+---
+
 # Auditing the Capsule Vision 2024 Challenge — Code and Data
 
 This repository accompanies the paper *"Auditing Capsule Vision 2024:
